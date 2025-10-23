@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DB-Bot Report Generator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>NeuroReport : AI-Powered Database Query and Report Generation System</h1>
+        </header>
+
+        <div class="main-content">
+            <div class="query-section">
+                <form id="queryForm">
+                    <div class="form-group">
+                        <label for="userQuery">Enter your query (English or Bangla):</label>
+                        <textarea 
+                            id="userQuery" 
+                            name="query" 
+                            placeholder="e.g., Total koto jon user ache database e? or Generate sales report for last month..."
+                            rows="4"
+                            required
+                        ></textarea>
+                    </div>
+                    <button type="submit" id="generateBtn" class="btn-primary">
+                        Generate Report
+                    </button>
+                </form>
+            </div>
+
+            <div id="loadingSection" class="loading-section hidden">
+                <div class="spinner"></div>
+                <p>Generating your report... This may take a few moments.</p>
+            </div>
+
+            <div id="resultSection" class="result-section hidden">
+                <div id="successMessage" class="success-message hidden">
+                    <h3>✅ Report Generated Successfully!</h3>
+                    <p>Your PDF report is ready for viewing.</p>
+                    <div class="action-buttons">
+                        <a id="viewPdfLink" href="#" target="_blank" class="btn-secondary">
+                            View PDF Report
+                        </a>
+                        <button id="newReportBtn" class="btn-outline">
+                            Generate New Report
+                        </button>
+                    </div>
+                </div>
+
+                <div id="errorMessage" class="error-message hidden">
+                    <h3>❌ Error Generating Report</h3>
+                    <p id="errorText"></p>
+                    <button id="retryBtn" class="btn-outline">Try Again</button>
+                </div>
+            </div>
+
+            <div class="recent-reports">
+                <h3>Recent Reports</h3>
+                <div id="reportsList" class="reports-list">
+                    <p class="no-reports">No reports generated yet</p>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>Developed by <span class="mpower-text">Asif Pervez Polok</span></p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
