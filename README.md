@@ -1,8 +1,12 @@
-![NeuroReport Logo](/home/asif/Pictures/Screenshots/Screenshot from 2025-10-23 16-03-52.png)
+<img width="1918" height="995" alt="Screenshot from 2025-10-23 16-03-52" src="https://github.com/user-attachments/assets/8822c152-f7f4-4694-85df-81522081c261" /> </br> </br>
 
-# NeuroReport: Report Generator
+# NeuroReport 🧠
 
-## Project Title
+[![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](https://choosealicense.com/licenses/mit/)
+[![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://python.org)
+
+
+# Project Title
 **NeuroReport** - AI-Powered Database Query and Report Generation Multi-Agent System
 
 ## About the Project
@@ -40,6 +44,7 @@ db-bot-project/
 ├── 🚫 .dockerignore             # Docker ignore rules
 └── 📖 README.md                 # This file
 ```
+---
 
 ## Detailed Code Implementation
 
@@ -72,6 +77,8 @@ Provides REST API endpoints and web interface:
 - `templates/index.html` - Responsive web interface
 - `static/style.css` - Modern CSS with gradient design
 - `static/script.js` - AJAX functionality and UI interactions
+
+  ---
 
 ## Agent Responsibilities
 
@@ -120,6 +127,8 @@ Provides REST API endpoints and web interface:
 - **Input**: Markdown tables + chart images
 - **Output**: PDF report file
 
+---
+
 ## How to Install and Run the Project
 
 ### Prerequisites
@@ -132,8 +141,8 @@ Provides REST API endpoints and web interface:
 
 1. **Clone and setup**:
 ```bash
-git clone <repository-url>
-cd db-bot-project
+git clone https://github.com/polok-dev98/AI-Powered-DBQuery-and-Report-Generation-Multi-Agent-System.git
+cd clone_folder
 ```
 
 2. **Create virtual environment**:
@@ -186,20 +195,38 @@ docker run --name db-bot-postgres -e POSTGRES_DB=your_db -e POSTGRES_USER=your_u
 
 3. **Run the application**
 
+---
+
 ## Input and Output Section
 
 ### Input Examples
-*(To be populated with actual examples)*
-- Natural language queries in English or Bangla
-- Database connection parameters
-- Report configuration preferences
+1. Input: **How many movies has each actor played in?** </br> </br> 
+Output: </br>
 
-### Output Examples
-*(To be populated with actual examples)*
-- Professional PDF reports
-- Data visualizations and charts
-- Formatted business summaries
-- SQL query execution results
+  <img width="669" height="872" alt="Screenshot from 2025-10-23 16-43-08" src="https://github.com/user-attachments/assets/f6014423-c274-4f7f-999f-09336c186042" />
+
+  </br></br>
+ 
+2. Input: **How many movies has each customer rented?** </br> </br> 
+Output: </br>
+
+ <img width="734" height="913" alt="Screenshot from 2025-10-23 16-48-19" src="https://github.com/user-attachments/assets/b91fc315-c797-4936-ac59-21b083062b17" />
+ 
+</br></br>
+
+3. Input: **প্রতিটি রেটিং ক্যাটাগরিতে (G, PG, PG-13 ইত্যাদি) কতটি চলচ্চিত্র উপলব্ধ আছে?** </br> </br> 
+Output: </br>
+
+ <img width="734" height="913" alt="Screenshot from 2025-10-23 16-52-13" src="https://github.com/user-attachments/assets/1cc333ab-9038-4b71-8ae1-aa5812339f29" />
+
+</br></br>
+
+4. Input: **জেনার এবং তারিখ অনুসারে কতবার ভাড়া নেওয়া হয়েছে এবং মোট আয় কত?** </br> </br> 
+Output: </br>
+
+<img width="734" height="913" alt="Screenshot from 2025-10-23 17-02-28" src="https://github.com/user-attachments/assets/6ef728b3-678c-4705-bdb1-799d1f92d4f7" /> </br>
+   
+---
 
 ## Technology Used
 
@@ -226,14 +253,17 @@ docker run --name db-bot-postgres -e POSTGRES_DB=your_db -e POSTGRES_USER=your_u
 
 ### Deployment & Containerization
 - **Docker** - Containerization platform
-- **Docker Compose** - Multi-container orchestration
 
 ### Development Tools
 - **Git** - Version control
 - **Virtual Environment** - Dependency isolation
 - **Environment Variables** - Configuration management
 
+
 ## Developed by
-**Asif Pervez Polok**
+**Asif Pervez Polok**  
+📧 **Email**: asifperveznstu.jsr369@gmail.com  
+🔗 **LinkedIn**: [polok98](https://www.linkedin.com/in/polok98/)  
+🐙 **GitHub**: [polok-dev98](https://github.com/polok-dev98)
 
 ---
