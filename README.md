@@ -80,7 +80,9 @@ Provides REST API endpoints and web interface:
 
   ---
 
-## Agent Responsibilities
+## Agent Responsibilities 
+
+🤖 All agents are powered by the Llama-3.3-70B-Versatile model, serving as the central intelligence engine for reasoning, analysis, and decision-making across the entire multi-agent workflow.
 
 ### 1. **Schema Agent** (`SchemaAgent`)
 **Purpose**: Understands the database structure and selects relevant tables
