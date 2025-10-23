@@ -88,16 +88,3 @@ if __name__ == '__main__':
     app.run(debug=True, host='0.0.0.0', port=5000)
 
 
-
-
-
-
-#How many movies has each actor played in?
-
-#How many movies has each customer rented?
-
-#Rental Count and Revenue by Genre and Date
-
-#What are the top 5 most frequently rented films?
-
-#How many films are available in each rating category (G, PG, PG-13, etc.)?
